@@ -324,19 +324,22 @@ transform: translateY(-4px);
     transform:rotate(8deg) scale(1.1);
 }
 
-.logo-texto h1{
-    margin:0;
-    color:#e6d9f0;
-    font-size:26px;
-    font-family: fantasy;
+
+.logo-texto h1 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 36px;
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
 }
 
-.logo-texto p{
-    margin:0;
-    color:#d63384;
-    font-size:20px;
-    font-family: fantasy;
+.logo-texto p {
+    margin: 5px 0 0;
+    color: #ffb5df;
+    font-size: 16px;
+    font-family: Georgia, serif;
 }
+
 
 .titulo-secao{
     text-align:center;
@@ -477,13 +480,15 @@ footer h3{
         min-width: 0;
     }
 
-    .logo-texto h1 {
-        font-size: 22px;
-    }
+    
+.logo-texto h1 {
+    font-size: 30px;
+}
 
-    .logo-texto p {
-        font-size: 15px;
-    }
+.logo-texto p {
+    font-size: 13px;
+}
+
 
     .acoes {
         flex-shrink: 0;
