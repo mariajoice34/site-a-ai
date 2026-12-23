@@ -1,0 +1,214 @@
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background: linear-gradient(180deg, #f5e6f7, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.carrinho-container {
+    background: linear-gradient(180deg, #f5e6f7, #ffffff);
+    width: 90%;
+    max-width: 900px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #7b2cbf;
+    margin-bottom: 25px;
+    font-family: fantasy;
+}
+
+#lista-carrinho {
+    margin-bottom: 20px;
+}
+
+.item-carrinho {
+    background: #f3e8ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    color: #5a189a;
+}
+
+.item-carrinho h4 {
+    white-space: pre-line;
+    margin-top: 0;
+}
+
+.total-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 22px;
+    border-radius: 18px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    background: #ffffff;
+    color: #5a189a;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.botoes-carrinho {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+button,
+.btn-voltar {
+    min-height: 40px;
+    min-width: 180px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #6a0dad, #b84b9e);
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+}
+
+.btn-voltar {
+    background: #7b2cbf;
+}
+
+.btn-voltar:hover {
+    background: #5a189a;
+}
+
+.controle-quantidade {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.controle-quantidade button {
+    min-width: 38px;
+    width: 38px;
+    min-height: 34px;
+    padding: 5px;
+    background: #7b2cbf;
+}
+
+.btn-remover {
+    background: #ff4d6d;
+    margin-top: 10px;
+}
+
+
+@media (max-width: 600px) {
+
+    
+    body {
+        padding: 10px;
+    }
+
+    .carrinho-container {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+
+    .carrinho-container {
+        width: 100%;
+        padding: 18px;
+    }
+
+    /* Somente os botões principais ficam largos */
+    .botoes-carrinho button,
+    .botoes-carrinho .btn-voltar {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Botões de aumentar e diminuir quantidade */
+    .controle-quantidade button {
+        width: 38px;
+        min-width: 38px;
+        flex-shrink: 0;
+    }
+
+    .total-box {
+        padding: 14px;
+    }
+}
+
+
+.dados-cliente {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    color: #5a189a;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+.dados-cliente h3 {
+    text-align: center;
+    margin-top: 0;
+    font-family: fantasy;
+}
+
+.dados-cliente label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.dados-cliente input,
+.dados-cliente select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 2px solid #e6d9f0;
+    border-radius: 12px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.acoes{
+    position:fixed;
+    top:20px;
+    right:20px;
+    z-index:9999;
+}
+.btn-icone{
+    width:55px;
+    height:55px;
+
+    background:white;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,.1);
+}
+
+.subtitulo{
+    text-align:center;
+    color:#777;
+    margin-top:-10px;
+    margin-bottom:25px;
+}
+
+
+/* Organização dos ingredientes no carrinho */
+.descricao-carrinho {
+    white-space: pre-line;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
