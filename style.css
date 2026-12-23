@@ -666,3 +666,20 @@ footer {
         font-size: 28px;
     }
 }
+
+
+/* NOVA FONTE DOS TÍTULOS */
+
+.logo-texto h1,
+.texto h2,
+.texto h2 span,
+.titulo-secao h2,
+.cardapio h2,
+.cardapio h3,
+.produto-item h2,
+.produto-item h3,
+footer h3 {
+    font-family: 'Bree Serif', Georgia, serif;
+    font-weight: 400;
+    font-style: normal;
+}
