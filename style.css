@@ -589,3 +589,80 @@ footer h3{
         background-color: rgb(101, 5, 139);
     }
 }
+
+
+/* PADRONIZAÇÃO DAS FONTES DO SITE */
+
+body,
+button,
+input,
+select,
+textarea {
+    font-family: 'Poppins', sans-serif;
+}
+
+.logo-texto h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 32px;
+    color: #ffffff;
+}
+
+.logo-texto p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #ffb5df;
+}
+
+.texto h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.texto h2 span {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 600;
+    color: #b32b91;
+}
+
+.cardapio h2,
+.titulo-secao h2,
+footer h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.texto p,
+.cardapio,
+.opcoes-monte,
+footer {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* FONTES NO CELULAR */
+
+@media (max-width: 768px) {
+
+    .logo-texto h1 {
+        font-size: 24px;
+    }
+
+    .logo-texto p {
+        font-size: 12px;
+    }
+
+    .texto h2 {
+        font-size: 34px;
+    }
+
+    .texto p {
+        font-size: 15px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 28px;
+    }
+}
