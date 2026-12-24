@@ -965,3 +965,29 @@ footer h3 {
         box-sizing: border-box;
     }
 }
+
+/* AJUSTE DA LARGURA DO MENU MOBILE */
+
+@media (max-width: 768px) {
+
+    :is(div, nav, section):has(> #btn-acai):has(> #btn-bebidas):has(> #btn-salgados) {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 15px;
+        margin-left: 0;
+        margin-right: 0;
+        box-sizing: border-box;
+        gap: 8px;
+    }
+
+    #btn-acai,
+    #btn-bebidas,
+    #btn-salgados {
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+        max-width: none;
+        margin: 0;
+        padding: 12px 5px;
+    }
+}
