@@ -1031,3 +1031,22 @@ footer h3 {
     border-radius: 20px;
     margin-top: 10px;
 }
+
+/* WHATSAPP FLUTUANTE - MOBILE */
+
+@media (max-width: 768px) {
+
+    .whatsapp-fixo {
+        width: 48px;
+        height: 48px;
+        font-size: 23px;
+        bottom: 15px;
+        right: 15px;
+        padding: 0;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+}
