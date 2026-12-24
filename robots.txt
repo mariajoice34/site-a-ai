@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://mariajoice34.github.io/site-a-ai/sitemap.xml
