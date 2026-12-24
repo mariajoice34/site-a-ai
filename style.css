@@ -683,3 +683,215 @@ footer h3 {
     font-weight: 400;
     font-style: normal;
 }
+
+
+/*VISUAL MONTE SEU AÇAÍ */
+
+.opcoes-monte {
+    font-family: 'Poppins', sans-serif;
+    margin-top: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.opcoes-monte h3,
+.opcoes-monte h4 {
+    color: #5a189a;
+    font-size: 16px;
+    margin: 20px 0 12px;
+    font-weight: 600;
+}
+
+.opcoes {
+    background: #f8f0fc;
+    padding: 12px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    border: 1px solid #ead9f3;
+}
+
+.opcoes label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #e7d9ee;
+    font-size: 14px;
+    color: #51236b;
+    cursor: pointer;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+
+.opcoes label:has(input:checked) {
+    background: #f0d9fa;
+    border-color: #a54bc5;
+    color: #65058b;
+}
+
+.opcoes input[type="checkbox"],
+.opcoes input[type="radio"] {
+    width: 19px;
+    height: 19px;
+    accent-color: #9b39bd;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+#preco-monte {
+    background: #f1e2fa;
+    color: #65058b;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.opcoes-monte .btn-finalizar {
+    width: 100%;
+    padding: 15px;
+    font-size: 15px;
+    border-radius: 30px;
+}
+
+@media (max-width: 768px) {
+
+    .opcoes {
+        padding: 10px;
+    }
+
+    .opcoes label {
+        min-height: 46px;
+        font-size: 14px;
+    }
+
+    .opcoes-monte h3,
+    .opcoes-monte h4 {
+        font-size: 15px;
+    }
+}
+
+/* ORGANIZAÇÃO DOS INGREDIENTES */
+
+.opcoes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.opcoes label {
+    margin: 0;
+    padding: 10px;
+    font-size: 13px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+    .opcoes {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* CARD EXCLUSIVO - MONTE SEU AÇAÍ */
+
+.monte-acai {
+    width: 100%;
+    max-width: 750px;
+    padding: 25px;
+    box-sizing: border-box;
+    border: 1px solid #ead9f3;
+    border-radius: 25px;
+}
+
+.monte-acai:hover {
+    transform: none;
+}
+
+.monte-acai .cardapio-img {
+    height: 280px;
+    background: #f8f0fc;
+}
+
+.monte-acai .cardapio-img img {
+    object-fit: contain;
+}
+
+.monte-acai:hover img {
+    transform: none;
+}
+
+.monte-acai > h2 {
+    font-size: 28px;
+    color: #65058b;
+}
+
+.monte-acai .btn-mostrar-opcoes {
+    display: block;
+    width: 100%;
+    margin: 15px auto;
+}
+
+.monte-acai .opcoes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.monte-acai .opcoes label {
+    min-height: 48px;
+    line-height: 1.4;
+}
+
+/* DESTAQUE DO VALOR TOTAL */
+
+.monte-acai .opcoes-monte > h2 {
+    background: #f1e2fa;
+    padding: 20px 10px;
+    border-radius: 15px;
+    font-size: 22px;
+    color: #65058b;
+}
+
+.monte-acai #preco-monte {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    font-size: 26px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .monte-acai {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .monte-acai .cardapio-img {
+        height: 230px;
+    }
+
+    .monte-acai > h2 {
+        font-size: 24px;
+    }
+
+    .monte-acai .opcoes label {
+        font-size: 12px;
+        padding: 8px;
+        gap: 6px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .monte-acai .opcoes {
+        grid-template-columns: 1fr;
+    }
+}
