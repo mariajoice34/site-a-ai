@@ -936,3 +936,32 @@ footer h3 {
 .monte-acai .opcoes input {
     accent-color: #65058b;
 }
+
+
+/* MENU DE CATEGORIAS NO CELULAR */
+
+@media (max-width: 768px) {
+
+    #btn-acai,
+    #btn-bebidas,
+    #btn-salgados {
+        display: inline-block;
+        width: 30%;
+        min-width: 0;
+        padding: 12px 5px;
+        margin: 0;
+        font-size: 13px;
+        box-sizing: border-box;
+    }
+
+    :is(div, nav, section):has(> #btn-acai):has(> #btn-bebidas):has(> #btn-salgados) {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: nowrap;
+        gap: 8px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
