@@ -194,7 +194,7 @@ function atualizarPrecoMonte() {
         total += (coberturas.length - 1) * 1.5;
     }
 
-    precoMonte.innerText = total.toFixed(2);
+    precoMonte.innerText = total.toFixed(2).replace(".", ",");
 }
 
 
@@ -259,7 +259,9 @@ function adicionarMonteAcai() {
         return;
     }
 
-    const total = parseFloat(document.getElementById("preco-monte").innerText);
+    const total = parseFloat(
+    document.getElementById("preco-monte").innerText.replace(",", ".")
+);
 
    
 let descricao = "🍧 Monte Seu Açaí\n";
@@ -348,7 +350,7 @@ function carregarCarrinho() {
                 <button onclick="alterarQuantidade(${index}, 1)">➕</button>
             </div>
 
-            <p>Subtotal: R$ ${(item.preco * item.quantidade).toFixed(2)}</p>
+           <p>Subtotal: R$ ${(item.preco * item.quantidade).toFixed(2).replace(".", ",")}</p>
 
             <button class="btn-remover" onclick="removerItem(${index})">
                 Remover
@@ -485,8 +487,8 @@ function finalizarPedido() {
 
         mensagem += `\n${index + 1}. ${item.descricao}\n`;
         mensagem += `Quantidade: ${item.quantidade}\n`;
-        mensagem += `Valor Unitário: R$ ${item.preco.toFixed(2)}\n`;
-        mensagem += `Subtotal: R$ ${subtotal.toFixed(2)}\n`;
+        mensagem += `Valor Unitário: R$ ${item.preco.toFixed(2).replace(".", ",")}\n`;
+        mensagem += `Subtotal: R$ ${subtotal.toFixed(2).replace(".", ",")}\n`;
 
         total += subtotal;
     });
@@ -494,8 +496,8 @@ function finalizarPedido() {
     total += taxaEntrega;
 
     mensagem += "\n";
-    mensagem += `🚚 *Taxa de Entrega:* R$ ${taxaEntrega.toFixed(2)}\n`;
-    mensagem += `💰 *TOTAL DO PEDIDO:* R$ ${total.toFixed(2)}\n`;
+    mensagem += `🚚 *Taxa de Entrega:* R$ ${taxaEntrega.toFixed(2).replace(".", ",")}\n`;
+    mensagem += `💰 *TOTAL DO PEDIDO:* R$ ${total.toFixed(2).replace(".", ",")}\n`;
     mensagem += "\n";
     mensagem += "🙏 Obrigado pela preferência!";
 
@@ -539,9 +541,9 @@ function atualizarTotalCarrinho() {
 
     const total = subtotal + taxa;
 
-    document.getElementById("subtotal").textContent = subtotal.toFixed(2);
-    document.getElementById("taxa-entrega").textContent = taxa.toFixed(2);
-    document.getElementById("total").textContent = total.toFixed(2);
+   document.getElementById("subtotal").textContent = subtotal.toFixed(2).replace(".", ",");
+document.getElementById("taxa-entrega").textContent = taxa.toFixed(2).replace(".", ",");
+document.getElementById("total").textContent = total.toFixed(2).replace(".", ",");
 }
 
 

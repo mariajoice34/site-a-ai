@@ -895,3 +895,44 @@ footer h3 {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* ALINHAMENTO DOS CARTÕES */
+
+.produto-item:not(.monte-acai) {
+    display: flex;
+    flex-direction: column;
+}
+
+.produto-item:not(.monte-acai) > button:last-child {
+    margin-top: auto;
+    width: 100%;
+}
+
+.produto-item:not(.monte-acai) .tamanhos {
+    margin-bottom: 12px;
+}
+
+.produto-item .cardapio-img {
+    flex-shrink: 0;
+}
+
+
+/* DESTAQUE DOS INGREDIENTES SELECIONADOS */
+
+.monte-acai .opcoes label {
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.monte-acai .opcoes label:has(input:checked) {
+    background: #ecd8fa;
+    border-color: #9c36b5;
+    color: #65058b;
+    font-weight: 600;
+    box-shadow: 0 0 0 1px #9c36b5;
+}
+
+.monte-acai .opcoes input {
+    accent-color: #65058b;
+}
