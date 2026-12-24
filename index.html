@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -5,35 +6,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Açaí Top</title>
     
-<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
-   <link rel="stylesheet" href="style.css?v=11">
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 
 <header id="topo">
-   <div class="logo">
-   <img src="img/logo.png" alt="Logo Açaí Top">
-    <div class="logo-texto">
-        <h1>Açaí Top</h1>
-        <p>Puro sabor & qualidade</p>
+    <div class="logo">
+        <img src="img/logo.png" alt="Logo Açaí Top">
+        <div class="logo-texto">
+            <h1>Açaí Top</h1>
+            <p>Puro sabor & qualidade</p>
+        </div>
     </div>
-</div>
 
     <div class="acoes">
         <a href="carrinho.html" class="btn-icone carrinho-btn">
-    🛒
-    <span id="contador-carrinho">0</span>
-</a>
+            🛒
+            <span id="contador-carrinho">0</span>
+        </a>
     </div>
 </header>
 
 <section class="corpo">
     <div class="texto">
-    <h2>
-        O melhor<br>
-        <span>Açaí</span><br>
-        da cidade!
-    </h2>
+        <h2>
+            O melhor<br>
+            <span>Açaí</span><br>
+            da cidade!
+        </h2>
         <p>Os melhores açaís da cidade, feitos com amor e ingredientes selecionados.</p>
         <button id="btn-ver-cardapio">Ver Cardápio</button>
     </div>
@@ -58,7 +59,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/açaiC.png" alt="Açaí Tradicional">
+                <img src="img/açaiC.png" alt="Açaí Tradicional" loading="lazy" decoding="async">
             </div>
 
             <span class="destaque">Mais vendido</span>
@@ -83,7 +84,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/Açaí-zero.png" alt="Açaí Zero">
+                <img src="img/Açaí-zero.png" alt="Açaí Zero" loading="lazy" decoding="async">
             </div>
 
             <h2>🍇 Açaí Zero</h2>
@@ -106,7 +107,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/creme-guarana.png" alt="Creme de Guaraná">
+                <img src="img/creme-guarana.png" alt="Creme de Guaraná" loading="lazy" decoding="async">
             </div>
 
             <h2>🍇 Creme de Guaraná</h2>
@@ -129,7 +130,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/cupuaçu.png" alt="Creme de Cupuaçu">
+                <img src="img/cupuaçu.png" alt="Creme de Cupuaçu" loading="lazy" decoding="async">
             </div>
 
             <h2>🍇 Creme de Cupuaçu</h2>
@@ -152,7 +153,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/açai-cupuaçu.png" alt="Mix Açaí com Cupuaçu">
+                <img src="img/açai-cupuaçu.png" alt="Mix Açaí com Cupuaçu" loading="lazy" decoding="async">
             </div>
 
             <h2>🍇 Mix Açaí + Cupuaçu</h2>
@@ -160,7 +161,7 @@
 
             <div class="tamanhos">
                 <label class="opcao-tamanho">
-                    <input type="checkbox" name="acai-cupuacu" value="Mix Açaí + Cupuaçu 350ml - R$ 10.00" >
+                    <input type="checkbox" name="acai-cupuacu" value="Mix Açaí + Cupuaçu 350ml - R$ 10.00">
                     <h3>350ml - R$ 10,00</h3>
                 </label>
 
@@ -175,7 +176,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/açai-guarana.png" alt="Mix Açaí com Guaraná">
+                <img src="img/açai-guarana.png" alt="Mix Açaí com Guaraná" loading="lazy" decoding="async">
             </div>
 
             <h2>🍇 Mix Açaí + Guaraná</h2>
@@ -183,7 +184,7 @@
 
             <div class="tamanhos">
                 <label class="opcao-tamanho">
-                    <input type="checkbox" name="acai-guarana" value="Mix Açaí + Guaraná 350ml - R$ 10.00" >
+                    <input type="checkbox" name="acai-guarana" value="Mix Açaí + Guaraná 350ml - R$ 10.00">
                     <h3>350ml - R$ 10,00</h3>
                 </label>
 
@@ -196,9 +197,11 @@
             </div>
         </div>
 
+        <!-- MONTE SEU AÇAÍ -->
+
         <div class="produto-item monte-acai">
             <div class="cardapio-img">
-                <img src="img/monte- seu-açai.png" alt="Monte seu Açaí">
+                <img src="img/monte- seu-açai.png" alt="Monte seu Açaí" loading="lazy" decoding="async">
             </div>
 
             <h2>🍧 Monte Seu Açaí</h2>
@@ -249,14 +252,17 @@
 
                 <h2>Total: R$ <span id="preco-monte">10.00</span></h2>
 
-               <button onclick="adicionarMonteAcai()" class="btn-finalizar">
-    Adicionar ao Carrinho
-</button>
+                <button onclick="adicionarMonteAcai()" class="btn-finalizar">
+                    Adicionar ao Carrinho
+                </button>
+
             </div>
         </div>
 
     </div>
 </section>
+
+<!-- CARDÁPIO DE BEBIDAS -->
 
 <section id="cardapio-bebidas" class="cardapio">
     <h2>🥤 Bebidas</h2>
@@ -265,14 +271,15 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/vitaminas.png" alt="Vitaminas">
+                <img src="img/vitaminas.png" alt="Vitaminas" loading="lazy" decoding="async">
             </div>
+
             <h2>🥤 Vitaminas</h2>
             <p>250ml com cobertura de leite condensado</p>
 
             <div class="tamanhos">
                 <label class="opcao-tamanho">
-                    <input type="checkbox" name="vitamina" value="Vitamina de Açaí 250ml com leite condensado - R$ 9.00" >
+                    <input type="checkbox" name="vitamina" value="Vitamina de Açaí 250ml com leite condensado - R$ 9.00">
                     <h3>Açaí - R$ 9,00</h3>
                 </label>
 
@@ -292,7 +299,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/coca.png" alt="Coca-Cola">
+                <img src="img/coca.png" alt="Coca-Cola" loading="lazy" decoding="async">
             </div>
 
             <h2>Coca-Cola</h2>
@@ -309,7 +316,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/guarana.jpg" alt="Guaraná">
+                <img src="img/guarana.jpg" alt="Guaraná" loading="lazy" decoding="async">
             </div>
 
             <h2>Guaraná</h2>
@@ -323,9 +330,10 @@
                 <button onclick="adicionarCarrinho(this)">Adicionar ao carrinho</button>
             </div>
         </div>
-         <div class="produto-item">
+
+        <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/fanta-uva.jpg" alt="Fanta Uva">
+                <img src="img/fanta-uva.jpg" alt="Fanta Uva" loading="lazy" decoding="async">
             </div>
 
             <h2>Fanta Uva</h2>
@@ -342,7 +350,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/pepsi.jpg" alt="Pepsi">
+                <img src="img/pepsi.jpg" alt="Pepsi" loading="lazy" decoding="async">
             </div>
 
             <h2>Pepsi</h2>
@@ -357,9 +365,9 @@
             </div>
         </div>
 
-         <div class="produto-item">
+        <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/acerola.jpg" alt="Acelora">
+                <img src="img/acerola.jpg" alt="Acelora" loading="lazy" decoding="async">
             </div>
 
             <h2>Suco de Acelora</h2>
@@ -376,14 +384,14 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/goiaba.png" alt="Goiaba">
+                <img src="img/goiaba.png" alt="Goiaba" loading="lazy" decoding="async">
             </div>
 
             <h2>Suco de Goiaba</h2>
 
             <div class="tamanhos">
                 <label class="opcao-tamanho">
-                    <input type="checkbox" name="suco" value="Goiaba - R$ 3.00" >
+                    <input type="checkbox" name="suco" value="Goiaba - R$ 3.00">
                     <h3>R$ 3,00</h3>
                 </label>
 
@@ -393,14 +401,14 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/manga.jpg" alt="Manga">
+                <img src="img/manga.jpg" alt="Manga" loading="lazy" decoding="async">
             </div>
 
             <h2>Suco de Manga</h2>
 
             <div class="tamanhos">
                 <label class="opcao-tamanho">
-                    <input type="checkbox" name="suco" value="manga - R$ 3.00" >
+                    <input type="checkbox" name="suco" value="manga - R$ 3.00">
                     <h3>R$ 3,00</h3>
                 </label>
 
@@ -410,7 +418,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/maracuja.jpg" alt="Maracuja">
+                <img src="img/maracuja.jpg" alt="Maracuja" loading="lazy" decoding="async">
             </div>
 
             <h2>Suco de maracujá</h2>
@@ -420,12 +428,15 @@
                     <input type="checkbox" name="suco" value="Maracuja - R$ 3.00">
                     <h3>R$ 3,00</h3>
                 </label>
+
                 <button onclick="adicionarCarrinho(this)">Adicionar ao carrinho</button>
             </div>
         </div>
-        
+
     </div>
 </section>
+
+<!-- CARDÁPIO DE SALGADOS -->
 
 <section id="cardapio-salgados" class="cardapio">
     <h2>🥟 Salgados</h2>
@@ -434,7 +445,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/coxinha.jpg" alt="Coxinha de Frango">
+                <img src="img/coxinha.jpg" alt="Coxinha de Frango" loading="lazy" decoding="async">
             </div>
 
             <h2>Coxinha</h2>
@@ -451,14 +462,14 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/pastel.png" alt="Pastel">
+                <img src="img/pastel.png" alt="Pastel" loading="lazy" decoding="async">
             </div>
 
             <h2>Pastel</h2>
 
             <div class="tamanhos">
                 <label class="opcao-tamanho">
-                    <input type="checkbox" name="pastel" value="Pastel de Carne - R$ 4.00" >
+                    <input type="checkbox" name="pastel" value="Pastel de Carne - R$ 4.00">
                     <h3>Carne - R$ 4,00</h3>
                 </label>
 
@@ -473,7 +484,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/empada.png" alt="Empada de Frango">
+                <img src="img/empada.png" alt="Empada de Frango" loading="lazy" decoding="async">
             </div>
 
             <h2>Empada de Frango</h2>
@@ -490,7 +501,7 @@
 
         <div class="produto-item">
             <div class="cardapio-img">
-                <img src="img/enroladinho.png" alt="Enroladinho">
+                <img src="img/enroladinho.png" alt="Enroladinho" loading="lazy" decoding="async">
             </div>
 
             <h2>Enroladinho</h2>
@@ -508,7 +519,7 @@
     </div>
 </section>
 
-
+<!-- RODAPÉ -->
 
 <footer>
     <h3>Açaí Top</h3>
@@ -521,12 +532,16 @@
     <p>Segunda a Domingo</p>
     <p>18h às 23h</p>
 </footer>
-<!-- Botão flutuante do WhatsApp -->
+
+<!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+
 <a href="https://wa.me/5584987228300"
    class="whatsapp-fixo"
    target="_blank">
-   💬
+    💬
 </a>
+
 <script src="scripts.js"></script>
+
 </body>
 </html>
