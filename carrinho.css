@@ -281,3 +281,274 @@ button,
         font-size: 16px;
     }
 }
+
+
+/* NOVO RESUMO DO PEDIDO */
+
+.total-box {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 18px;
+    border: 1px solid #ead9f3;
+    box-sizing: border-box;
+}
+
+.total-box p {
+    font-size: 15px;
+    font-weight: 500;
+    color: #666666;
+    margin: 12px 0;
+}
+
+.total-box h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #65058b;
+    border-top: 1px solid #ead9f3;
+    padding-top: 16px;
+    margin: 16px 0 0;
+}
+
+/* RESUMO NO CELULAR */
+
+@media (max-width: 600px) {
+
+    .total-box {
+        padding: 16px;
+    }
+
+    .total-box p {
+        font-size: 14px;
+    }
+
+    .total-box h2 {
+        font-size: 22px;
+    }
+}
+
+
+/* CAMPOS DO PEDIDO */
+
+.dados-cliente {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #ead9f3;
+    box-sizing: border-box;
+}
+
+.dados-cliente label {
+    display: block;
+    color: #51236b;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.dados-cliente input,
+.dados-cliente select {
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    background-color: #fcf9ff;
+    border: 1px solid #dfcce9;
+    border-radius: 12px;
+    color: #51236b;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+}
+
+.dados-cliente select {
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 35px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2365058b' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+}
+
+.dados-cliente input:focus,
+.dados-cliente select:focus {
+    outline: none;
+    border-color: #a54bc5;
+    box-shadow: 0 0 0 3px #f0e0fa;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 600px) {
+
+    .dados-cliente {
+        padding: 16px;
+    }
+
+    .dados-cliente input,
+    .dados-cliente select {
+        font-size: 16px;
+    }
+}
+
+
+/* NOVOS BOTÕES DO CARRINHO */
+
+#btn-finalizar,
+.btn-voltar,
+button[onclick="limparCarrinho()"] {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    padding: 14px 20px;
+    margin: 12px 0;
+    border-radius: 30px;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+/* FINALIZAR PEDIDO */
+
+#btn-finalizar {
+    background: #25a85b;
+    color: #ffffff;
+    border: none;
+    box-shadow: 0 5px 15px rgba(37, 168, 91, 0.2);
+}
+
+#btn-finalizar:hover {
+    background: #1d914c;
+}
+
+#btn-finalizar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* CONTINUAR COMPRANDO */
+
+.btn-voltar {
+    background: transparent;
+    color: #65058b;
+    border: 1px solid #9b39bd;
+}
+
+.btn-voltar:hover {
+    background: #f1e2fa;
+}
+
+/* LIMPAR CARRINHO */
+
+button[onclick="limparCarrinho()"] {
+    background: transparent;
+    color: #b94b65;
+    border: none;
+    box-shadow: none;
+    font-size: 14px;
+}
+
+button[onclick="limparCarrinho()"]:hover {
+    background: #fff0f3;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 600px) {
+
+    #btn-finalizar,
+    .btn-voltar {
+        font-size: 14px;
+        min-height: 48px;
+    }
+}
+
+
+/* PRODUTOS NO CARRINHO */
+
+.item-carrinho {
+    background: #ffffff;
+    border: 1px solid #ead9f3;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.descricao-carrinho {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #51236b;
+    line-height: 1.7;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+    margin: 0 0 15px;
+}
+
+.controle-quantidade {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.controle-quantidade button {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #dfcce9;
+    border-radius: 10px;
+    background: #f1e2fa;
+    color: #65058b;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.controle-quantidade span {
+    font-size: 17px;
+    font-weight: 600;
+    color: #65058b;
+}
+
+.item-carrinho p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #65058b;
+}
+
+.item-carrinho .btn-remover {
+    width: auto;
+    padding: 8px 16px;
+    background: #fff0f3;
+    color: #b94b65;
+    border: 1px solid #f3cbd5;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 600px) {
+
+    .item-carrinho {
+        padding: 15px;
+    }
+
+    .descricao-carrinho {
+        font-size: 14px;
+    }
+
+    .controle-quantidade button {
+        width: 44px;
+        height: 44px;
+    }
+}
