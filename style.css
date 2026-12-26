@@ -952,7 +952,7 @@ footer h3 {
         box-sizing: border-box;
     }
 
-/* MENU MOBILE*/
+/* MENU MOBILE CORRIGIDO */
 
 @media (max-width: 768px) {
 
@@ -960,8 +960,9 @@ footer h3 {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 8px;
-        width: auto;
-        margin: 20px 15px;
+        width: calc(100% - 30px);
+        max-width: 100%;
+        margin: 20px auto;
         padding: 0;
         box-sizing: border-box;
     }
