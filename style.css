@@ -904,8 +904,11 @@ footer h3 {
     flex-direction: column;
 }
 
-.produto-item:not(.monte-acai) > button:last-child {
+/* Alinhamento dos botões dos produtos */
+.produto-item:not(.monte-acai) .tamanhos {
     margin-top: auto;
+}
+.produto-item:not(.monte-acai) .tamanhos button {
     width: 100%;
 }
 
@@ -938,22 +941,6 @@ footer h3 {
 }
 
 
-/* MENU DE CATEGORIAS NO CELULAR */
-
-@media (max-width: 768px) {
-
-    #btn-acai,
-    #btn-bebidas,
-    #btn-salgados {
-        display: inline-block;
-        width: 30%;
-        min-width: 0;
-        padding: 12px 5px;
-        margin: 0;
-        font-size: 13px;
-        box-sizing: border-box;
-    }
-
     :is(div, nav, section):has(> #btn-acai):has(> #btn-bebidas):has(> #btn-salgados) {
         display: flex;
         flex-direction: row;
@@ -964,35 +951,8 @@ footer h3 {
         width: 100%;
         box-sizing: border-box;
     }
-}
 
-/* AJUSTE DA LARGURA DO MENU MOBILE */
-
-@media (max-width: 768px) {
-
-    :is(div, nav, section):has(> #btn-acai):has(> #btn-bebidas):has(> #btn-salgados) {
-        width: 100%;
-        max-width: 100%;
-        padding: 0 15px;
-        margin-left: 0;
-        margin-right: 0;
-        box-sizing: border-box;
-        gap: 8px;
-    }
-
-    #btn-acai,
-    #btn-bebidas,
-    #btn-salgados {
-        flex: 1 1 0;
-        width: auto;
-        min-width: 0;
-        max-width: none;
-        margin: 0;
-        padding: 12px 5px;
-    }
-}
-
-/* MENU MOBILE CORRIGIDO */
+/* MENU MOBILE*/
 
 @media (max-width: 768px) {
 
@@ -1049,4 +1009,15 @@ footer h3 {
         justify-content: center;
         box-sizing: border-box;
     }
+}
+
+/* CORREÇÃO DA ROLAGEM DOS CARDÁPIOS */
+
+@media (min-width: 769px) {
+
+    .cardapio,
+    .titulo-secao {
+        scroll-margin-top: 110px;
+    }
+
 }

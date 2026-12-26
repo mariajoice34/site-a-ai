@@ -129,14 +129,14 @@ button,
         padding: 18px;
     }
 
-    /* Somente os botões principais ficam largos */
+/* Somente os botões principais ficam largos */
     .botoes-carrinho button,
     .botoes-carrinho .btn-voltar {
         width: 100%;
         box-sizing: border-box;
     }
 
-    /* Botões de aumentar e diminuir quantidade */
+/* Botões de aumentar e diminuir quantidade */
     .controle-quantidade button {
         width: 38px;
         min-width: 38px;
@@ -300,7 +300,7 @@ button,
     margin: 12px 0;
 }
 
-.total-box h2 {
+.total-box h3 {
     font-size: 24px;
     font-weight: 700;
     color: #65058b;
@@ -321,7 +321,7 @@ button,
         font-size: 14px;
     }
 
-    .total-box h2 {
+    .total-box h3 {
         font-size: 22px;
     }
 }
