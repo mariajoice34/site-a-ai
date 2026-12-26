@@ -473,43 +473,7 @@ function finalizarPedido() {
 
     let total = 0;
 
-    let mensagem = "🍧 *NOVO PEDIDO - AÇAÍ TOP*\n";
-    mensagem += "\n\n";
-
-    mensagem += "👤 *Cliente:* " + nome + "\n";
-    mensagem += "🚚 *Tipo do pedido:* " + tipoEntrega + "\n";
-
-    if (tipoEntrega === "Entrega") {
-        mensagem += "📍 *Endereço:* " + endereco + "\n";
-
-        if (referencia.trim() !== "") {
-            mensagem += "📌 *Referência:* " + referencia + "\n";
-        }
-    }
-
-    mensagem += "💳 *Pagamento:* " + pagamento + "\n\n";
-
-    mensagem += "🛒 *ITENS DO PEDIDO*\n";
-    mensagem += "\n";
-
-    carrinho.forEach((item, index) => {
-        let subtotal = item.preco * item.quantidade;
-
-        mensagem += `\n${index + 1}. ${item.descricao}\n`;
-        mensagem += `Quantidade: ${item.quantidade}\n`;
-        mensagem += `Valor Unitário: R$ ${item.preco.toFixed(2).replace(".", ",")}\n`;
-        mensagem += `Subtotal: R$ ${subtotal.toFixed(2).replace(".", ",")}\n`;
-
-        total += subtotal;
-    });
-
-    total += taxaEntrega;
-
-    mensagem += "\n";
-    mensagem += `🚚 *Taxa de Entrega:* R$ ${taxaEntrega.toFixed(2).replace(".", ",")}\n`;
-    mensagem += `💰 *TOTAL DO PEDIDO:* R$ ${total.toFixed(2).replace(".", ",")}\n`;
-    mensagem += "\n";
-    mensagem += "🙏 Obrigado pela preferência!";
+    let mensagem =
 
 
 const botaoFinalizar = document.getElementById("btn-finalizar");
