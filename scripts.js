@@ -73,7 +73,17 @@ function configurarBotaoHome() {
 // ===============================
 
 function pegarCarrinho() {
-    return JSON.parse(localStorage.getItem("carrinho")) || [];
+    try {
+        const carrinho = JSON.parse(
+            localStorage.getItem("carrinho")
+        );
+
+        return Array.isArray(carrinho) ? carrinho : [];
+
+    } catch (erro) {
+        console.error("Erro ao carregar o carrinho:", erro);
+        return [];
+    }
 }
 
 function salvarCarrinho(carrinho) {
