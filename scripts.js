@@ -473,7 +473,48 @@ function finalizarPedido() {
 
     let total = 0;
 
-    let mensagem =
+    let mensagem = "\u{1F367} *NOVO PEDIDO - AÇAÍ TOP*\n\n";
+
+mensagem += "\u{1F464} *Cliente:* " + nome + "\n";
+mensagem += "\u{1F69A} *Tipo do pedido:* " + tipoEntrega + "\n";
+
+if (tipoEntrega === "Entrega") {
+
+    mensagem += "\u{1F4CD} *Endereço:* " + endereco + "\n";
+
+    if (referencia.trim() !== "") {
+        mensagem += "\u{1F4CC} *Referência:* " + referencia + "\n";
+    }
+}
+
+mensagem += "\u{1F4B3} *Pagamento:* " + pagamento + "\n\n";
+
+mensagem += "\u{1F6D2} *ITENS DO PEDIDO*\n\n";
+
+carrinho.forEach((item, index) => {
+
+    let subtotal = item.preco * item.quantidade;
+
+    let descricao = item.descricao.replace(
+        /R\$ (\d+)\.(\d{2})\b/g,
+        "R$ $1,$2"
+    );
+
+    mensagem += `${index + 1}. ${descricao}\n`;
+    mensagem += `Quantidade: ${item.quantidade}\n`;
+    mensagem += `Valor Unitário: R$ ${item.preco.toFixed(2).replace(".", ",")}\n`;
+    mensagem += `Subtotal: R$ ${subtotal.toFixed(2).replace(".", ",")}\n\n`;
+
+    total += subtotal;
+});
+
+total += taxaEntrega;
+
+mensagem += `\u{1F69A} *Taxa de Entrega:* R$ ${taxaEntrega.toFixed(2).replace(".", ",")}\n`;
+
+mensagem += `\u{1F4B0} *TOTAL DO PEDIDO:* R$ ${total.toFixed(2).replace(".", ",")}\n\n`;
+
+mensagem += "\u{1F64F} Obrigado pela preferência!";
 
 
 const botaoFinalizar = document.getElementById("btn-finalizar");
