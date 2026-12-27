@@ -162,7 +162,7 @@ function adicionarCarrinho(botao) {
     salvarCarrinho(carrinho);
     atualizarContadorCarrinho();
 
-    alert("✅ Item adicionado ao carrinho!");
+    mostrarNotificacao("✅ Item adicionado ao carrinho!");
 
     selecionado.checked = false;
 }
@@ -305,8 +305,7 @@ descricao += "\nCoberturas: " +
 salvarCarrinho(carrinho);
 atualizarContadorCarrinho();
 
-alert("✅ Monte Seu Açaí adicionado ao carrinho!");
-
+mostrarNotificacao("✅ Seu açaí foi adicionado ao carrinho!");
 // Limpa todas as opções selecionadas
 const opcoesSelecionadas = document.querySelectorAll(
     "#opcoes-monte-acai input[type='checkbox']:checked"
@@ -442,6 +441,9 @@ function finalizarPedido() {
     const referencia = document.getElementById("referencia-cliente").value;
     const pagamento = document.getElementById("pagamento-cliente").value;
     const tipoEntrega = document.getElementById("tipo-entrega").value;
+    const observacoes = document.getElementById(
+    "observacoes-cliente"
+).value.trim();
 
     if (nome.trim() === "") {
         alert("Digite seu nome!");
@@ -473,8 +475,17 @@ function finalizarPedido() {
 
     let total = 0;
 
-    let mensagem = "\u{1F367} *NOVO PEDIDO - AÇAÍ TOP*\n\n";
+let mensagem = "\u{1F367} *NOVO PEDIDO - AÇAÍ TOP*\n\n";
 
+if (!lojaEstaAberta()) {
+
+    mensagem += "\u{1F4C5} *PEDIDO ANTECIPADO*\n";
+
+    mensagem += "Pedido realizado fora do horário de funcionamento.\n";
+
+    mensagem += "Atendimento no próximo horário de funcionamento.\n\n";
+
+}
 mensagem += "\u{1F464} *Cliente:* " + nome + "\n";
 mensagem += "\u{1F69A} *Tipo do pedido:* " + tipoEntrega + "\n";
 
@@ -488,6 +499,11 @@ if (tipoEntrega === "Entrega") {
 }
 
 mensagem += "\u{1F4B3} *Pagamento:* " + pagamento + "\n\n";
+
+if (observacoes !== "") {
+    mensagem += "\u{1F4DD} *Observações do pedido:*\n";
+    mensagem += observacoes + "\n\n";
+}
 
 mensagem += "\u{1F6D2} *ITENS DO PEDIDO*\n\n";
 
@@ -574,3 +590,105 @@ function atualizarCamposEntrega() {
         camposEntrega.style.display = "none";
     }
 }
+
+// ===============================
+// NOTIFICAÇÕES PERSONALIZADAS
+// ===============================
+
+let tempoNotificacao;
+
+function mostrarNotificacao(mensagem) {
+
+    let notificacao = document.getElementById("notificacao");
+
+    if (!notificacao) {
+        notificacao = document.createElement("div");
+        notificacao.id = "notificacao";
+        notificacao.className = "notificacao";
+        notificacao.setAttribute("role", "status");
+        notificacao.setAttribute("aria-live", "polite");
+
+        document.body.appendChild(notificacao);
+    }
+
+    notificacao.textContent = mensagem;
+    notificacao.classList.add("ativa");
+
+    clearTimeout(tempoNotificacao);
+
+    tempoNotificacao = setTimeout(() => {
+        notificacao.classList.remove("ativa");
+    }, 3000);
+}
+
+// ===============================
+// HORÁRIO DE FUNCIONAMENTO
+// ===============================
+
+function lojaEstaAberta() {
+
+    const agora = new Date();
+
+    const horario = new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/Fortaleza",
+        weekday: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        hourCycle: "h23"
+    });
+
+    const partes = horario.formatToParts(agora);
+
+    const dia = partes.find(p => p.type === "weekday").value;
+
+    const hora = Number(
+        partes.find(p => p.type === "hour").value
+    );
+
+    // Segunda-feira: fechado
+    if (dia === "Mon") {
+        return false;
+    }
+
+    // Terça a domingo: das 18h às 23h
+    return hora >= 18 && hora < 23;
+}
+
+function atualizarStatusLoja() {
+
+    const status = document.getElementById("status-loja");
+
+    const aviso = document.getElementById(
+        "aviso-loja-fechada"
+    );
+
+    const aberta = lojaEstaAberta();
+
+    // Atualiza o indicador na página principal
+    if (status) {
+
+        status.classList.remove("aberto", "fechado");
+
+        if (aberta) {
+            status.textContent = "Aberto agora";
+            status.classList.add("aberto");
+        } else {
+            status.textContent = "Fechado agora";
+            status.classList.add("fechado");
+        }
+    }
+
+    // Exibe o aviso no carrinho quando estiver fechado
+    if (aviso) {
+        aviso.hidden = aberta;
+    }
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    atualizarStatusLoja();
+
+    // Atualiza o indicador a cada 30 segundos
+    setInterval(atualizarStatusLoja, 30000);
+
+});

@@ -552,3 +552,74 @@ button[onclick="limparCarrinho()"]:hover {
         height: 44px;
     }
 }
+
+/* AVISO DE PEDIDO ANTECIPADO */
+
+.aviso-loja-fechada {
+    background: #fff7e6;
+    border: 1px solid #f2d28b;
+    border-left: 4px solid #e6a23c;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 20px;
+    color: #936017;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    box-sizing: border-box;
+}
+
+.aviso-loja-fechada strong {
+    font-size: 15px;
+}
+
+.aviso-loja-fechada p {
+    margin: 8px 0 0;
+}
+
+@media (max-width: 600px) {
+    .aviso-loja-fechada {
+        font-size: 13px;
+        padding: 12px;
+    }
+}
+
+/* CAMPO DE OBSERVAÇÕES DO PEDIDO */
+
+.dados-cliente textarea {
+    width: 100%;
+    min-height: 110px;
+    padding: 12px 14px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    background: #fcf9ff;
+    border: 1px solid #dfcce9;
+    border-radius: 12px;
+    color: #51236b;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    box-sizing: border-box;
+    resize: vertical;
+    transition: 0.2s ease;
+}
+
+.dados-cliente textarea:focus {
+    outline: none;
+    border-color: #a54bc5;
+    box-shadow: 0 0 0 3px #f0e0fa;
+}
+
+.dados-cliente textarea::placeholder {
+    color: #999999;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 600px) {
+
+    .dados-cliente textarea {
+        font-size: 16px;
+        min-height: 100px;
+    }
+}
